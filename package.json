@@ -1,0 +1,13 @@
+{
+  "name": "ts-fundamentals-exercise",
+  "version": "1.0.0",
+  "description": "End-of-Day 1 Comprehensive TypeScript Exercise",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "tsc",
+    "run": "tsc && node dist/challenge.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
